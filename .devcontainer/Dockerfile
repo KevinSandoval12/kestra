@@ -47,8 +47,8 @@ RUN case "$BUILDPLATFORM" in \
   mv OpenJDK25U-jdk_${OS_ARCHITECTURE}_hotspot_25.0.2_10.tar.gz openjdk-25.0.2.tar.gz
 RUN tar -xzvf openjdk-25.0.2.tar.gz && \
   mv jdk-25.0.2+10 jdk-21 && \
-  mv jdk-25 /usr/java/
-ENV JAVA_HOME=/usr/java/jdk-25
+  mv jdk-21 /usr/java/
+ENV JAVA_HOME=/usr/java/jdk-21
 ENV PATH="$PATH:$JAVA_HOME/bin"
 # Will load a custom configuration file for Micronaut
 ENV MICRONAUT_ENVIRONMENTS=local,override
